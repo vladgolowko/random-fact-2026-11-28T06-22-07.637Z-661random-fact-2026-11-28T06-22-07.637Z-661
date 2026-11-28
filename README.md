@@ -1,2 +1,5 @@
-# random-fact-2026-11-28T06-22-07.637Z-661random-fact-2026-11-28T06-22-07.637Z-661
-"Daily unique fact: " + steps.code.$return_value.fact
+# Daily Random Fact
+
+A meteor has only destroyed one satellite, which was the European Space Agency's Olympus in 1993.
+
+*Generated on 2026-11-28T06:22:12.735Z*
